@@ -1,8 +1,14 @@
 <!--
   File: section-hero.html
   Page: Home
-  Section: Hero — full-bleed background image with headline, subheadline, and CTA button
-  Last Updated: 2026-03-29
+  Section: Hero — off-season message (full-bleed background image, "see you in 2027"
+           headline, and social-follow icon row). The golf-tournament CTA button, next-game
+           badge, and hero stats are removed for the off-season — they are NOT CSS-hidden
+           (despite an old comment here once claiming otherwise) and would show stale
+           hardcoded "2026" fallback text via page.js's showComingSoonMessages() if left in.
+           page.js null-guards their absence, so removing them here is safe. Restore them
+           (and fix the hardcoded year in page.js) once the 2027 schedule is live.
+  Last Updated: 2026-08-24
 -->
 
 <section class="ts-hero-v2" id="home">
@@ -11,19 +17,14 @@
     <div class="ts-hero-gradient"></div>
 
     <div class="ts-hero-content-v2">
-        <!-- Next Game Badge — currently hidden via CSS -->
-        <div class="ts-next-game-badge" id="nextGameBadge">
-            <span class="badge-label">Next Game</span>
-            <span class="badge-info" id="nextGameInfo">Loading...</span>
+        <h1 class="ts-hero-headline">See You in 2027!</h1>
+        <p class="ts-hero-subheadline">Thanks for an incredible 2026 season. We'll be back on the field in May 2027 — follow us on social media so you never miss an update.</p>
+
+        <div class="ts-hero-social-row">
+            <a href="https://www.facebook.com/CvilleTomSox" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook" class="ts-hero-social-icon"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/cvilletomsox" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram" class="ts-hero-social-icon"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://x.com/cvilletomsox" target="_blank" rel="noopener noreferrer" aria-label="Follow us on X (Twitter)" class="ts-hero-social-icon"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
         </div>
-
-        <!-- Hero Stats — currently hidden via CSS -->
-        <div class="ts-hero-stats" id="heroStats"></div>
-    </div>
-
-    <!-- Floating side CTA — positioned outside content to avoid overlapping flyer text -->
-    <div class="ts-hero-cta">
-        <a href="https://www.zeffy.com/en-us/ticketing/6th-annual-tom-sox-golf-tournament" class="ts-btn-secondary" target="_blank" rel="noopener noreferrer">RESERVE YOUR SPOT</a>
     </div>
 
     <div class="ts-scroll-indicator" aria-hidden="true">
