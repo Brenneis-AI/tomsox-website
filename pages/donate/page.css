@@ -2,7 +2,7 @@
   File: page.css
   Page: Donate
   Section: All page-level styles for the Donate page
-  Last Updated: 2026-02-22
+  Last Updated: 2026-12-17
 */
 
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Arimo:wght@400;600;700&display=swap');
@@ -114,6 +114,17 @@ body {
 .hero-cta-btn:focus-visible {
     outline: 3px solid #ffffff;
     outline-offset: 4px;
+}
+
+/* 501(c)(3) line under the hero button */
+.hero-tax-note {
+    margin: 20px 0 0;
+    font-family: 'Arimo', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: #f3f4f6;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 /* ============================================================
@@ -293,6 +304,16 @@ body {
     font-size: 0.875rem;
     color: var(--body-text);
     font-weight: 600;
+}
+
+/* 501(c)(3) / tax-deductible statement under the Donate Now button */
+.tax-deductible-note {
+    margin: 12px auto 0;
+    max-width: 560px;
+    font-family: 'Arimo', sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--body-text);
 }
 
 /* ============================================================
