@@ -1,9 +1,9 @@
-<script>
+﻿<script>
 /*
   File: page.js
   Page: Home
   Section: All page-level JavaScript — banner, schedule ticker, countdown timer, photo gallery
-  Last Updated: 2026-02-20
+  Last Updated: 2026-08-24
 */
 
 
@@ -21,7 +21,9 @@
         const rows = csvText.trim().split(/\r?\n/);
         if (rows.length < 2) return null;
 
-        const headers = rows[0].split(',').map(function(h) { return h.trim(); });
+        /* Fixed schema, not read from the sheet's header row — a client clearing/retyping
+           a header cell (e.g. blanking "Link") must never silently break the banner link. */
+        const headers = ['IsActive', 'Message', 'Link'];
         const fields  = [];
         let current   = '';
         let inQuotes  = false;
@@ -253,12 +255,12 @@ function TomSoxHomePage() {
     }
 
     function showComingSoonMessages() {
-        if (nextGameInfoEl) nextGameInfoEl.textContent = '2026 Schedule Coming Soon';
+        if (nextGameInfoEl) nextGameInfoEl.textContent = '2027 Schedule Coming Soon';
 
         if (tickerTrackEl) {
             tickerTrackEl.innerHTML = '<div style="text-align:center;padding:40px 20px;color:#666;">'
                 + '<div style="font-size:2rem;margin-bottom:10px;">📅</div>'
-                + '<div style="font-size:1.2rem;font-weight:600;margin-bottom:8px;color:#333;">2026 Season Schedule Coming Soon!</div>'
+                + '<div style="font-size:1.2rem;font-weight:600;margin-bottom:8px;color:#333;">2027 Season Schedule Coming Soon!</div>'
                 + '<div style="font-size:0.95rem;line-height:1.5;">We\'re finalizing our game schedule for the upcoming season.<br>Check back soon or follow us on social media for updates!</div>'
                 + '</div>';
         }

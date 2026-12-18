@@ -1,14 +1,15 @@
 <!--
   File: section-hero.html
   Page: Home
-  Section: Hero — off-season message (full-bleed background image, "see you in 2027"
-           headline, and social-follow icon row). The golf-tournament CTA button, next-game
+  Section: Hero — off-season message (full-bleed background image, headline, and
+           social-follow icon row). TEMP: 2027 Early Bird season ticket promo copy + button
+           through 2026-12-31 — restore the commented "See You in 2027!" copy afterward. The golf-tournament CTA button, next-game
            badge, and hero stats are removed for the off-season — they are NOT CSS-hidden
            (despite an old comment here once claiming otherwise) and would show stale
            hardcoded "2026" fallback text via page.js's showComingSoonMessages() if left in.
            page.js null-guards their absence, so removing them here is safe. Restore them
            (and fix the hardcoded year in page.js) once the 2027 schedule is live.
-  Last Updated: 2026-08-24
+  Last Updated: 2026-12-07
 -->
 
 <section class="ts-hero-v2" id="home">
@@ -17,8 +18,15 @@
     <div class="ts-hero-gradient"></div>
 
     <div class="ts-hero-content-v2">
-        <h1 class="ts-hero-headline">See You in 2027!</h1>
-        <p class="ts-hero-subheadline">Thanks for an incredible 2026 season. We'll be back on the field in May 2027 — follow us on social media so you never miss an update.</p>
+        <!-- TEMP PROMO — 2027 Early Bird season tickets (remove after 2026-12-31).
+             Previous copy to restore:
+             <h1 class="ts-hero-headline">See You in 2027!</h1>
+             <p class="ts-hero-subheadline">Thanks for an incredible 2026 season. We'll be back on the field on June 3, 2027 — follow us on social media so you never miss an update.</p>
+        -->
+        <h1 class="ts-hero-headline">2027 Season Tickets Are Here!</h1>
+        <p class="ts-hero-subheadline">Catch all 18 home games at Early Bird prices: $75 for adults, $60 for seniors 55+, youth 4 to 12, first responders and military. Offer ends Dec 31. Makes a great Christmas gift!</p>
+        <a href="/tickets#season-tickets-section" class="ts-hero-promo-btn">Buy Season Tickets</a>
+        <!-- END TEMP PROMO -->
 
         <div class="ts-hero-social-row">
             <a href="https://www.facebook.com/CvilleTomSox" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook" class="ts-hero-social-icon"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>

@@ -1,8 +1,9 @@
-/*
+﻿/*
   File: page.css
   Page: Home
   Section: All page-level styles — hero, countdown, ticker, banner, CTA, gallery, summer camp, plan your visit, valley league
-  Last Updated: 2026-05-19
+           (includes TEMP Early Bird hero button styles — remove after 2026-12-31)
+  Last Updated: 2026-12-07
 */
 
 /* ============================================
@@ -214,6 +215,57 @@ img {
     margin-right: auto;
 }
 
+/* TEMP PROMO — Early Bird season tickets hero button (remove after 2026-12-31) */
+.ts-hero-promo-btn {
+    display: inline-block;
+    margin: -12px 0 28px;
+    padding: 16px 40px;
+    background-color: var(--green);
+    color: var(--navy);
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.ts-hero-promo-btn:hover,
+.ts-hero-promo-btn:focus-visible {
+    background-color: var(--white);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+/* END TEMP PROMO */
+
+.ts-hero-social-row {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.ts-hero-social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(132, 189, 0, 0.9);
+    color: var(--navy);
+    font-size: 1.25rem;
+    transition: all 0.3s ease;
+}
+
+.ts-hero-social-icon:hover {
+    background: var(--white);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
 @keyframes cta-pulse {
     0%, 100% { transform: translateY(-50%) scale(1); }
     50%      { transform: translateY(-50%) scale(1.06); }
@@ -326,6 +378,19 @@ img {
         margin-bottom: 30px;
     }
 
+    .ts-hero-social-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 1.1rem;
+    }
+
+    /* TEMP PROMO — remove after 2026-12-31 */
+    .ts-hero-promo-btn {
+        margin: -10px 0 22px;
+        padding: 14px 30px;
+        font-size: 1.05rem;
+    }
+
     .ts-btn-secondary {
         writing-mode: horizontal-tb;
         text-orientation: initial;
@@ -404,6 +469,14 @@ img {
     text-align: center;
     margin: 0 0 25px 0;
     letter-spacing: 0.3px;
+}
+
+.ts-countdown-offseason-text {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    color: var(--dark-gray);
+    text-align: center;
+    margin: 0;
 }
 
 .ts-countdown-grid {

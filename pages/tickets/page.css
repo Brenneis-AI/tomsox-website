@@ -1,8 +1,8 @@
 /*
   File: page.css
   Page: Tickets
-  Section: Page-level styles
-  Last Updated: 2026-02-22
+  Section: Page-level styles (includes TEMP Early Bird callout styles — remove after 2026-12-31)
+  Last Updated: 2026-12-07
 */
 
 /* =========================================================
@@ -478,6 +478,69 @@ body {
     margin: 0 auto;
 }
 
+/* TEMP PROMO — 2027 Early Bird callout (remove after 2026-12-31) */
+.early-bird-callout {
+    max-width: 860px;
+    margin: 0 auto 60px;
+    padding: 36px 40px;
+    background: var(--navy);
+    border-left: 8px solid var(--brand-green);
+    border-radius: 12px;
+    box-shadow: 0 8px 28px rgba(27, 54, 93, 0.25);
+    text-align: center;
+}
+
+.early-bird-badge {
+    display: inline-block;
+    margin-bottom: 14px;
+    padding: 6px 18px;
+    background: var(--brand-green);
+    color: var(--navy);
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 20px;
+}
+
+.early-bird-heading {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.25rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1.15;
+    color: var(--light-text) !important;
+    margin: 0 0 16px;
+}
+
+.early-bird-text {
+    font-family: 'Arimo', sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.92) !important;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .early-bird-callout {
+        padding: 28px 22px;
+        border-left-width: 6px;
+        margin-bottom: 44px;
+    }
+
+    .early-bird-heading {
+        font-size: 1.6rem;
+    }
+
+    .early-bird-text {
+        font-size: 1rem;
+    }
+}
+/* END TEMP PROMO */
+
 /* Pricing Tiers */
 .pricing-tiers-section {
     background: #ffffff;
@@ -614,6 +677,45 @@ body {
     align-self: flex-end;
     margin-bottom: 12px;
 }
+
+/* TEMP PROMO — Early Bird strikethrough price (remove after 2026-12-31) */
+.price-offer-tag {
+    display: table;
+    margin: 0 auto 12px;
+    padding: 5px 14px;
+    background: #FF5A1F;
+    color: #ffffff !important;
+    font-family: 'Oswald', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-radius: 20px;
+}
+
+.price-was {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #9ca3af !important;
+    align-self: center;
+    margin-right: 14px;
+}
+
+.price-was s {
+    text-decoration-thickness: 3px;
+    text-decoration-color: #FF5A1F;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+/* END TEMP PROMO */
 
 .pricing-features {
     list-style: none;
