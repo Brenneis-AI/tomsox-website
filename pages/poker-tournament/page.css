@@ -2,7 +2,7 @@
   File: page.css
   Page: Poker Tournament
   Section: All page-level styles — hero, details cards, what's included, sponsors grid, final CTA
-  Last Updated: 2026-12-18
+  Last Updated: 2026-12-19
 */
 
 /* ============================================
@@ -172,8 +172,13 @@
     }
 
     .pk-hero-grid {
-        grid-template-columns: 1.1fr 1fr;
-        gap: 64px;
+        max-width: 1240px;
+        grid-template-columns: 1fr 1.25fr;
+        gap: 56px;
+    }
+
+    .pk-hero-image img {
+        max-width: 100%;
     }
 
     .pk-hero-content {
