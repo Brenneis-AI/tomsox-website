@@ -1,0 +1,415 @@
+/*
+  File: page.css
+  Page: Poker Tournament
+  Section: All page-level styles — hero, details cards, what's included, sponsors grid, final CTA
+  Last Updated: 2026-12-18
+*/
+
+/* ============================================
+   FONTS
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Arimo:wght@400;600;700&display=swap');
+
+
+/* ============================================
+   ROOT VARIABLES
+   ============================================ */
+:root {
+    --pk-green: #84BD00;
+    --pk-navy: #1b365d;
+    --pk-navy-deep: #12253f;
+    --pk-white: #ffffff;
+    --pk-cream: #f4f7ee;
+    --pk-dark-gray: #333333;
+    --pk-light-gray: #a7a8aa;
+    --pk-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    --pk-font-heading: 'Oswald', sans-serif;
+    --pk-font-body: 'Arimo', sans-serif;
+}
+
+
+/* ============================================
+   SHARED
+   ============================================ */
+.pk-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.pk-section-headline {
+    font-family: var(--pk-font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--pk-navy);
+    text-align: center;
+    margin: 0 0 12px;
+}
+
+.pk-section-subtext {
+    font-family: var(--pk-font-body);
+    font-size: 1.05rem;
+    color: var(--pk-dark-gray);
+    text-align: center;
+    margin: 0 0 36px;
+}
+
+.pk-btn-primary,
+.pk-btn-outline {
+    display: inline-block;
+    padding: 16px 36px;
+    font-family: var(--pk-font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 50px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.pk-btn-primary {
+    background-color: var(--pk-green);
+    color: var(--pk-navy);
+    border: 2px solid var(--pk-green);
+}
+
+.pk-btn-primary:hover,
+.pk-btn-primary:focus-visible {
+    background-color: var(--pk-white);
+    border-color: var(--pk-white);
+    color: var(--pk-navy);
+}
+
+.pk-btn-outline {
+    background-color: transparent;
+    color: var(--pk-white);
+    border: 2px solid var(--pk-white);
+}
+
+.pk-btn-outline:hover,
+.pk-btn-outline:focus-visible {
+    background-color: var(--pk-white);
+    color: var(--pk-navy);
+}
+
+
+/* ============================================
+   HERO — copy left, flyer right (stacks on mobile)
+   ============================================ */
+.pk-hero {
+    background: linear-gradient(135deg, var(--pk-navy-deep) 0%, var(--pk-navy) 100%);
+    color: var(--pk-white);
+    padding: 48px 20px 56px;
+}
+
+.pk-hero-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.pk-hero-content {
+    text-align: center;
+}
+
+.pk-hero-eyebrow {
+    display: inline-block;
+    font-family: var(--pk-font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--pk-navy);
+    background-color: var(--pk-green);
+    padding: 6px 16px;
+    border-radius: 4px;
+    margin: 0 0 20px;
+}
+
+.pk-hero-headline {
+    font-family: var(--pk-font-heading);
+    font-size: 2.6rem;
+    font-weight: 700;
+    line-height: 1.05;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+    color: var(--pk-white);
+}
+
+.pk-hero-text {
+    font-family: var(--pk-font-body);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0 0 32px;
+    opacity: 0.95;
+}
+
+.pk-hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.pk-hero-image img {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+@media (min-width: 900px) {
+    .pk-hero {
+        padding: 80px 20px;
+    }
+
+    .pk-hero-grid {
+        grid-template-columns: 1.1fr 1fr;
+        gap: 64px;
+    }
+
+    .pk-hero-content {
+        text-align: left;
+    }
+
+    .pk-hero-headline {
+        font-size: 4rem;
+    }
+
+    .pk-hero-buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ============================================
+   EVENT DETAILS
+   ============================================ */
+.pk-details {
+    background-color: var(--pk-white);
+    padding: 64px 0;
+}
+
+.pk-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 32px 0 48px;
+}
+
+.pk-detail-card {
+    background-color: var(--pk-cream);
+    border-top: 4px solid var(--pk-green);
+    border-radius: 10px;
+    padding: 24px 16px;
+    text-align: center;
+    box-shadow: var(--pk-shadow);
+}
+
+.pk-detail-icon {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.pk-detail-title {
+    font-family: var(--pk-font-heading);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--pk-light-gray);
+    margin: 0 0 6px;
+}
+
+.pk-detail-value {
+    font-family: var(--pk-font-heading);
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--pk-navy);
+    margin: 0 0 6px;
+}
+
+.pk-detail-note {
+    font-family: var(--pk-font-body);
+    font-size: 0.9rem;
+    color: var(--pk-dark-gray);
+    margin: 0;
+}
+
+.pk-includes {
+    background-color: var(--pk-navy);
+    color: var(--pk-white);
+    border-radius: 12px;
+    padding: 36px 24px;
+    text-align: center;
+}
+
+.pk-includes-headline {
+    font-family: var(--pk-font-heading);
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--pk-green);
+    margin: 0 0 20px;
+}
+
+.pk-includes-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 28px;
+    font-family: var(--pk-font-heading);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pk-includes-text {
+    font-family: var(--pk-font-body);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    max-width: 680px;
+    margin: 0 auto;
+    opacity: 0.95;
+}
+
+.pk-includes-note {
+    font-family: var(--pk-font-body);
+    font-size: 0.95rem;
+    margin: 20px auto 0;
+    max-width: 680px;
+}
+
+.pk-includes-note a {
+    color: var(--pk-green);
+    font-weight: 700;
+}
+
+@media (min-width: 900px) {
+    .pk-details {
+        padding: 88px 0;
+    }
+
+    .pk-section-headline {
+        font-size: 2.5rem;
+    }
+
+    .pk-details-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+    }
+
+    .pk-includes {
+        padding: 48px;
+    }
+}
+
+
+/* ============================================
+   SPONSORS
+   ============================================ */
+.pk-sponsors {
+    background-color: var(--pk-cream);
+    padding: 64px 0;
+}
+
+.pk-sponsor-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.pk-sponsor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--pk-white);
+    border: 1px solid #e2e6dc;
+    border-radius: 10px;
+    padding: 20px;
+    min-height: 120px;
+    transition: border-color 0.25s ease;
+}
+
+.pk-sponsor:hover,
+.pk-sponsor:focus-visible {
+    border-color: var(--pk-green);
+}
+
+.pk-sponsor img {
+    max-width: 100%;
+    max-height: 80px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.pk-sponsor-cta {
+    font-family: var(--pk-font-body);
+    font-size: 1rem;
+    color: var(--pk-dark-gray);
+    text-align: center;
+    margin: 32px 0 0;
+}
+
+.pk-sponsor-cta a {
+    color: var(--pk-navy);
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+@media (min-width: 900px) {
+    .pk-sponsors {
+        padding: 88px 0;
+    }
+
+    .pk-sponsor-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+    }
+}
+
+
+/* ============================================
+   FINAL CTA
+   ============================================ */
+.pk-final-cta {
+    background: linear-gradient(135deg, var(--pk-navy) 0%, var(--pk-navy-deep) 100%);
+    color: var(--pk-white);
+    padding: 64px 0;
+    text-align: center;
+}
+
+.pk-final-headline {
+    font-family: var(--pk-font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0 0 12px;
+    color: var(--pk-white);
+}
+
+.pk-final-text {
+    font-family: var(--pk-font-body);
+    font-size: 1.05rem;
+    margin: 0 0 28px;
+    opacity: 0.9;
+}
+
+@media (min-width: 900px) {
+    .pk-final-headline {
+        font-size: 2.75rem;
+    }
+}

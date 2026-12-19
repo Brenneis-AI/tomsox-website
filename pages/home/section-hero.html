@@ -3,13 +3,15 @@
   Page: Home
   Section: Hero — off-season message (full-bleed background image, headline, and
            social-follow icon row). TEMP: 2027 Early Bird season ticket promo copy + button
-           through 2026-12-31 — restore the commented "See You in 2027!" copy afterward. The golf-tournament CTA button, next-game
+           through 2026-12-31 — restore the commented "See You in 2027!" copy afterward. A secondary
+           "Poker Tournament" link to /poker-tournament sits beside the promo button; keep it
+           through the 2027-01-23 event even after the Early Bird copy comes down. The golf-tournament CTA button, next-game
            badge, and hero stats are removed for the off-season — they are NOT CSS-hidden
            (despite an old comment here once claiming otherwise) and would show stale
            hardcoded "2026" fallback text via page.js's showComingSoonMessages() if left in.
            page.js null-guards their absence, so removing them here is safe. Restore them
            (and fix the hardcoded year in page.js) once the 2027 schedule is live.
-  Last Updated: 2026-12-07
+  Last Updated: 2026-12-18
 -->
 
 <section class="ts-hero-v2" id="home">
@@ -25,7 +27,10 @@
         -->
         <h1 class="ts-hero-headline">2027 Season Tickets Are Here!</h1>
         <p class="ts-hero-subheadline">Catch all 18 home games at Early Bird prices: $75 for adults, $60 for seniors 55+, youth 4 to 12, first responders and military. Offer ends Dec 31. Makes a great Christmas gift!</p>
-        <a href="/tickets#season-tickets-section" class="ts-hero-promo-btn">Buy Season Tickets</a>
+        <div class="ts-hero-promo-row">
+            <a href="/tickets#season-tickets-section" class="ts-hero-promo-btn">Buy Season Tickets</a>
+            <a href="/poker-tournament" class="ts-hero-poker-link">Poker Tournament · Jan 23 →</a>
+        </div>
         <!-- END TEMP PROMO -->
 
         <div class="ts-hero-social-row">

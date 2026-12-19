@@ -2,8 +2,9 @@
   File: page.css
   Page: Home
   Section: All page-level styles — hero, countdown, ticker, banner, CTA, gallery, summer camp, plan your visit, valley league
-           (includes TEMP Early Bird hero button styles — remove after 2026-12-31)
-  Last Updated: 2026-12-07
+           (includes TEMP Early Bird hero button styles — remove after 2026-12-31;
+           poker tournament hero link styles — remove after 2027-01-23)
+  Last Updated: 2026-12-18
 */
 
 /* ============================================
@@ -241,6 +242,42 @@ img {
 }
 /* END TEMP PROMO */
 
+/* Hero promo row — Early Bird button + secondary poker tournament link (keep link through 2027-01-23) */
+.ts-hero-promo-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px 18px;
+    margin: -12px 0 28px;
+}
+
+.ts-hero-promo-row .ts-hero-promo-btn {
+    margin: 0;
+}
+
+.ts-hero-poker-link {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: rgba(27, 54, 93, 0.55);
+    color: var(--white);
+    border: 2px solid var(--white);
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.ts-hero-poker-link:hover,
+.ts-hero-poker-link:focus-visible {
+    background-color: var(--white);
+    color: var(--navy);
+}
+
 .ts-hero-social-row {
     display: flex;
     justify-content: center;
@@ -389,6 +426,15 @@ img {
         margin: -10px 0 22px;
         padding: 14px 30px;
         font-size: 1.05rem;
+    }
+
+    .ts-hero-promo-row {
+        margin: -10px 0 22px;
+    }
+
+    .ts-hero-poker-link {
+        padding: 12px 26px;
+        font-size: 0.95rem;
     }
 
     .ts-btn-secondary {
