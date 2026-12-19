@@ -192,6 +192,16 @@
     .pk-hero-buttons {
         flex-direction: row;
         flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* Tighter hero buttons on desktop so both fit side by side in the text column */
+    .pk-hero-buttons .pk-btn-primary,
+    .pk-hero-buttons .pk-btn-outline {
+        padding: 14px 20px;
+        font-size: 1.05rem;
+        letter-spacing: 0.5px;
+        white-space: nowrap;
     }
 }
 
@@ -359,6 +369,17 @@
     width: auto;
     height: auto;
     object-fit: contain;
+}
+
+/* TEMP: "Become a Sponsor" email button (until sponsors are confirmed) */
+.pk-sponsor-contact {
+    text-align: center;
+}
+
+.pk-sponsor-contact .pk-btn-primary {
+    text-transform: none;
+    letter-spacing: 0.5px;
+    word-break: break-word;
 }
 
 .pk-sponsor-cta {
