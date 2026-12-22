@@ -2,7 +2,7 @@
   File: page.css
   Page: Poker Tournament
   Section: All page-level styles — hero, details cards, what's included, sponsors grid, final CTA
-  Last Updated: 2026-12-19
+  Last Updated: 2026-12-22
 */
 
 /* ============================================
@@ -340,13 +340,17 @@
     padding: 64px 0;
 }
 
+/* Centered flex row so 1, 2, 3... sponsors all sit centered */
 .pk-sponsor-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 16px;
 }
 
 .pk-sponsor {
+    flex: 0 1 calc(50% - 8px);
+    box-sizing: border-box;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -365,13 +369,21 @@
 
 .pk-sponsor img {
     max-width: 100%;
-    max-height: 80px;
+    max-height: 140px;
     width: auto;
     height: auto;
     object-fit: contain;
 }
 
-/* TEMP: "Become a Sponsor" email button (until sponsors are confirmed) */
+/* Sponsor recruitment call-out below the logos */
+.pk-sponsor-recruit {
+    margin-top: 48px;
+}
+
+.pk-sponsor-recruit .pk-section-subtext {
+    margin-bottom: 20px;
+}
+
 .pk-sponsor-contact {
     text-align: center;
 }
@@ -402,8 +414,12 @@
     }
 
     .pk-sponsor-grid {
-        grid-template-columns: repeat(4, 1fr);
         gap: 24px;
+    }
+
+    .pk-sponsor {
+        flex-basis: calc(25% - 18px);
+        min-height: 180px;
     }
 }
 

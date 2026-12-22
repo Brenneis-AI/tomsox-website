@@ -2,10 +2,9 @@
   File: section-main.html
   Page: Poker Tournament
   Section: Full page — hero (copy + photo), event details, sponsors, final reserve CTA.
-           Event details match the Zeffy listing. Sponsors section is TEMPORARILY a "Become a
-           Sponsor" call-out (email chesley@tomsox.org); the logo grid is commented out in place
-           and gets restored once sponsors are confirmed.
-  Last Updated: 2026-12-19
+           Event details match the Zeffy listing. Sponsors: logo grid (Charlottesville Elks
+           Lodge #389 so far) plus a "still available" call-out to chesley@tomsox.org.
+  Last Updated: 2026-12-22
 -->
 
 <!-- HERO -->
@@ -75,25 +74,23 @@
 <!-- SPONSORS -->
 <section class="pk-sponsors">
   <div class="pk-container">
-    <!-- TEMP: sponsor call-out until sponsors are confirmed. Once they are, replace this
-         headline + text + button with the commented-out "Thank You" block below. -->
-    <h2 class="pk-section-headline">Become a Sponsor</h2>
-    <p class="pk-section-subtext">Want your business at the table? Sponsorship opportunities are available for the 2027 Poker Tournament. Email Chesley to learn more.</p>
-    <div class="pk-sponsor-contact">
-      <a href="mailto:chesley@tomsox.org?subject=Poker%20Tournament%20Sponsorship" class="pk-btn-primary">Email chesley@tomsox.org</a>
-    </div>
-    <!-- END TEMP -->
-
-    <!-- RESTORE when sponsors are confirmed (one .pk-sponsor block per sponsor):
     <h2 class="pk-section-headline">Thank You to Our Sponsors</h2>
     <p class="pk-section-subtext">This night wouldn't happen without the local businesses behind it.</p>
     <div class="pk-sponsor-grid">
-      <a href="[SPONSOR WEBSITE]" class="pk-sponsor" target="_blank" rel="noopener noreferrer">
-        <img src="[SPONSOR LOGO URL]" alt="[SPONSOR NAME] logo" loading="lazy">
-      </a>
+      <!-- One .pk-sponsor block per sponsor. Use <a href="..." class="pk-sponsor" target="_blank"
+           rel="noopener noreferrer"> instead of <div> when the sponsor has a website to link. -->
+      <div class="pk-sponsor">
+        <img src="https://files.leadconnectorhq.com/file/6b2ae7cdfbf9e4c90a407014/charlottesville-elks-lodge-389.webp" alt="Charlottesville Elks Lodge #389 logo" loading="lazy">
+      </div>
     </div>
-    <p class="pk-sponsor-cta">Want your business at the table? <a href="mailto:chesley@tomsox.org">Email Chesley about sponsoring</a>.</p>
-    -->
+
+    <!-- Sponsor recruitment call-out — keep while more sponsors are being added -->
+    <div class="pk-sponsor-recruit">
+      <p class="pk-section-subtext">Want your business at the table? Sponsorship opportunities are still available for the 2027 Poker Tournament.</p>
+      <div class="pk-sponsor-contact">
+        <a href="mailto:chesley@tomsox.org?subject=Poker%20Tournament%20Sponsorship" class="pk-btn-primary">Email chesley@tomsox.org</a>
+      </div>
+    </div>
   </div>
 </section>
 
